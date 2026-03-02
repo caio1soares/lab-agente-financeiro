@@ -1,0 +1,46 @@
+data,descricao,categoria,valor,tipo
+2025-10-01,Salário,receita,4500.00,entrada
+2025-10-02,Aluguel,moradia,950.00,saida
+2025-10-03,Supermercado Extra,alimentacao,387.50,saida
+2025-10-05,Spotify,lazer,21.90,saida
+2025-10-07,Farmácia Drogasil,saude,67.00,saida
+2025-10-08,iFood,alimentacao,42.90,saida
+2025-10-10,Uber,transporte,28.50,saida
+2025-10-12,Conta de Luz,moradia,145.00,saida
+2025-10-15,Internet Vivo,moradia,119.90,saida
+2025-10-18,Academia SmartFit,saude,99.90,saida
+2025-10-20,Gasolina Shell,transporte,180.00,saida
+2025-10-22,Curso Udemy,educacao,27.90,saida
+2025-10-25,Restaurante,alimentacao,85.00,saida
+2025-10-28,Steam Jogo,lazer,49.90,saida
+2025-10-30,Conta de Água,moradia,65.00,saida
+2025-11-01,Salário,receita,4500.00,entrada
+2025-11-02,Aluguel,moradia,950.00,saida
+2025-11-03,Supermercado Pão de Açúcar,alimentacao,412.30,saida
+2025-11-05,Netflix,lazer,39.90,saida
+2025-11-07,Consulta Médica,saude,150.00,saida
+2025-11-09,99 Corrida,transporte,22.00,saida
+2025-11-10,iFood,alimentacao,55.80,saida
+2025-11-12,Conta de Luz,moradia,138.00,saida
+2025-11-15,Internet Vivo,moradia,119.90,saida
+2025-11-18,Academia SmartFit,saude,99.90,saida
+2025-11-20,Gasolina Shell,transporte,195.00,saida
+2025-11-22,Livro Amazon,educacao,45.00,saida
+2025-11-25,Padaria,alimentacao,32.00,saida
+2025-11-28,Spotify,lazer,21.90,saida
+2025-11-30,Conta de Água,moradia,58.00,saida
+2025-12-01,Salário,receita,4500.00,entrada
+2025-12-01,Freelance Design,receita,800.00,entrada
+2025-12-02,Aluguel,moradia,950.00,saida
+2025-12-03,Supermercado Extra,alimentacao,520.00,saida
+2025-12-05,Disney+,lazer,33.90,saida
+2025-12-07,Farmácia,saude,42.00,saida
+2025-12-10,Uber,transporte,35.00,saida
+2025-12-12,Conta de Luz,moradia,165.00,saida
+2025-12-15,Internet Vivo,moradia,119.90,saida
+2025-12-18,Academia SmartFit,saude,99.90,saida
+2025-12-20,Gasolina Shell,transporte,210.00,saida
+2025-12-22,Presente Natal,lazer,150.00,saida
+2025-12-25,Ceia de Natal,alimentacao,280.00,saida
+2025-12-28,Curso Alura,educacao,84.00,saida
+2025-12-30,Conta de Água,moradia,72.00,saida

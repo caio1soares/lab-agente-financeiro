@@ -1,0 +1,62 @@
+[
+    {
+        "nome": "Tesouro Selic",
+        "categoria": "renda_fixa",
+        "risco": "baixo",
+        "rentabilidade": "100% da Selic (atualmente ~13,25% a.a.)",
+        "aporte_minimo": 30.00,
+        "liquidez": "D+1 (resgate em 1 dia útil)",
+        "imposto_renda": "Tabela regressiva (22,5% a 15%)",
+        "indicado_para": "Reserva de emergência e iniciantes",
+        "vantagens": "Segurança do Tesouro Nacional, liquidez alta, aporte mínimo baixo",
+        "desvantagens": "Rentabilidade pode ser menor que outros produtos de renda fixa"
+    },
+    {
+        "nome": "CDB Liquidez Diária",
+        "categoria": "renda_fixa",
+        "risco": "baixo",
+        "rentabilidade": "102% do CDI",
+        "aporte_minimo": 100.00,
+        "liquidez": "D+0 (resgate imediato)",
+        "imposto_renda": "Tabela regressiva (22,5% a 15%)",
+        "indicado_para": "Quem busca segurança com rendimento diário e liquidez imediata",
+        "vantagens": "FGC até R$250 mil, liquidez diária, rendimento acima da poupança",
+        "desvantagens": "Incide IR sobre rendimentos"
+    },
+    {
+        "nome": "LCI/LCA",
+        "categoria": "renda_fixa",
+        "risco": "baixo",
+        "rentabilidade": "95% do CDI",
+        "aporte_minimo": 1000.00,
+        "liquidez": "Carência mínima de 90 dias",
+        "imposto_renda": "Isento para pessoa física",
+        "indicado_para": "Quem pode esperar 90 dias e quer isenção de IR",
+        "vantagens": "Isento de IR, FGC até R$250 mil",
+        "desvantagens": "Carência de 90 dias, aporte mínimo mais alto"
+    },
+    {
+        "nome": "Fundo Multimercado Moderado",
+        "categoria": "fundo",
+        "risco": "medio",
+        "rentabilidade": "CDI + 2% (estimativa, pode variar)",
+        "aporte_minimo": 500.00,
+        "liquidez": "D+3 a D+30 (varia conforme o fundo)",
+        "imposto_renda": "Tabela regressiva + come-cotas semestral",
+        "indicado_para": "Perfil moderado que busca diversificação",
+        "vantagens": "Gestão profissional, diversificação automática",
+        "desvantagens": "Taxa de administração, rentabilidade não garantida"
+    },
+    {
+        "nome": "Fundo de Ações",
+        "categoria": "fundo",
+        "risco": "alto",
+        "rentabilidade": "Variável (depende do mercado)",
+        "aporte_minimo": 100.00,
+        "liquidez": "D+3 a D+30 (varia conforme o fundo)",
+        "imposto_renda": "15% sobre ganhos na venda",
+        "indicado_para": "Perfil arrojado com foco no longo prazo (5+ anos)",
+        "vantagens": "Potencial de alta rentabilidade no longo prazo",
+        "desvantagens": "Alta volatilidade, risco de perda, não indicado para curto prazo"
+    }
+]
